@@ -1,4 +1,4 @@
-# RAFFY 👾
+# RAFFY 
 
 A small ESP32-C3 powered digital pet inspired by the classic Tamagotchi.
 
